@@ -33,7 +33,7 @@ const FLOWER_CENTRE = [240, 10, 10];
 const FLOWER_SIZE = 9;
 
 // ── STEP 4 · YOUR LABEL ───────────────────────────────────────────
-const SPECIES = "Bubblegum Cherrybloom";
+const SPECIES = "Prunus serrulata Kanzan";
 const COMMON_NAME = "Bnocchi";
 const YOUR_NAME = "Mervell";
 const NOTES = "Feed it 10g of chewed bubblegum, provide ample light and water daily for it to grow.";
